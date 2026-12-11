@@ -1,0 +1,29 @@
+{
+  "name": "shipfu",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copy-sqlite-wasm.js",
+    "dev": "vite",
+    "prebuild": "node scripts/copy-sqlite-wasm.js",
+    "build": "vite build",
+    "test": "node --test",
+    "preview": "vite preview",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0",
+    "@types/sql.js": "^1.16.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^8.1.1",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/status-bar": "^9.0.2",
+    "sql.js": "1.11.0"
+  }
+}

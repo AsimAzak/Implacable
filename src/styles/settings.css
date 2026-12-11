@@ -1,0 +1,311 @@
+.settings-page {
+  gap: 13px;
+  padding-bottom: 12px;
+}
+
+.settings-group {
+  overflow: hidden;
+  scroll-margin-top: 16px;
+}
+
+.settings-group-heading {
+  display: flex;
+  min-height: 65px;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(100deg, rgba(38, 58, 88, 0.37), rgba(17, 28, 48, 0.08)),
+    rgba(14, 23, 40, 0.22);
+}
+
+.settings-group-icon {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(195, 169, 120, 0.22);
+  border-radius: 11px;
+  color: var(--accent);
+  background: rgba(195, 169, 120, 0.08);
+}
+
+.settings-group-heading .eyebrow {
+  font-size: 8px;
+}
+
+.settings-group-heading h2 {
+  margin: 3px 0 0;
+  color: #e3eaf4;
+  font-size: 14px;
+  font-weight: 570;
+  letter-spacing: -0.015em;
+}
+
+.settings-group-content {
+  display: grid;
+  gap: 13px;
+  padding: 14px;
+}
+
+.settings-group-content > .form-field {
+  display: grid;
+  gap: 6px;
+  color: #cbd6e5;
+  font-size: 10px;
+}
+
+.settings-group-content > .form-field select {
+  min-height: 39px;
+  padding: 0 10px;
+  border: 1px solid rgba(163, 183, 211, 0.18);
+  border-radius: 9px;
+  color: #e1e9f3;
+  background: #111b2e;
+  font: inherit;
+}
+
+.settings-group-content .ai-temperature-field > span {
+  display: flex;
+  justify-content: space-between;
+}
+
+.settings-group-content .ai-temperature-field input {
+  accent-color: var(--accent);
+}
+
+.settings-group-content small {
+  color: var(--dim);
+  font-size: 9px;
+}
+
+.settings-group-content .ai-privacy-note {
+  margin: 0;
+  color: #91a0b7;
+  font-size: 9px;
+  line-height: 1.65;
+}
+
+.settings-group-content .ai-settings-actions,
+.settings-group-content .ai-key-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.settings-group-content .settings-inline-form {
+  display: grid;
+  gap: 8px;
+}
+
+.settings-group-content .ai-settings-actions .primary-button,
+.settings-group-content .ai-settings-actions .secondary-button,
+.settings-group-content .ai-key-actions .secondary-button,
+.settings-group-content .settings-inline-form > .primary-button,
+.settings-group-content > .secondary-button {
+  min-height: 35px;
+  font-size: 9px;
+}
+
+.settings-group-content .ai-settings-actions .text-button {
+  margin-left: auto;
+  font-size: 9px;
+}
+
+.settings-group-content .screen-message {
+  width: 100%;
+  margin: 0;
+}
+
+.settings-group-content .ai-key-row {
+  display: grid;
+  gap: 9px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(11, 16, 32, 0.32);
+}
+
+.usage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.usage-grid span,
+.usage-breakdown p {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--dim);
+  font-size: 9px;
+}
+
+.usage-grid strong { color: #e1e9f3; }
+.usage-breakdown h3 { margin: 4px 0 7px; color: #cbd6e5; font-size: 10px; }
+.usage-breakdown p { margin: 0 0 5px; }
+.usage-pricing-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.usage-pricing-grid input { min-width: 0; padding: 8px; border: 1px solid var(--line); border-radius: 7px; color: #e1e9f3; background: #111b2e; font: inherit; font-size: 9px; }
+.usage-pricing-grid button { min-height: 32px; font-size: 9px; }
+
+.settings-group-content .ai-key-row > p {
+  margin: 0;
+  color: #aab8ca;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.settings-group-content .device-notification-options {
+  display: grid;
+  gap: 9px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.settings-group-content .device-settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.settings-group-content .device-settings-grid .form-field {
+  min-width: 0;
+}
+
+.settings-group-content .device-settings-grid .form-field input,
+.settings-group-content .device-settings-grid .form-field select {
+  width: 100%;
+  min-height: 37px;
+  padding: 0 8px;
+  border: 1px solid rgba(163, 183, 211, 0.18);
+  border-radius: 9px;
+  color: #e1e9f3;
+  background: #111b2e;
+  font: inherit;
+}
+
+.settings-group-content .settings-inline-form {
+  padding: 0;
+}
+
+.settings-subheading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--line);
+}
+
+.settings-subheading h3 {
+  margin: 0;
+  color: #dce5f1;
+  font-size: 11px;
+  font-weight: 610;
+}
+
+.settings-subheading span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.memory-list {
+  display: grid;
+  gap: 5px;
+}
+
+.memory-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.memory-row:last-child {
+  border-bottom: 0;
+}
+
+.memory-category {
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 680;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.memory-row p {
+  margin: 5px 0;
+  color: #c1ccdb;
+  font-size: 10px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.memory-row time {
+  color: var(--dim);
+  font-size: 8px;
+}
+
+.memory-row .task-action {
+  flex: 0 0 auto;
+}
+
+.widget-help {
+  padding: 12px;
+  border: 1px solid rgba(163, 183, 211, 0.12);
+  border-radius: 12px;
+  background: rgba(211, 224, 241, 0.035);
+}
+
+.widget-help strong {
+  color: #d7c394;
+  font-size: 10px;
+}
+
+.widget-help p {
+  margin: 6px 0 0;
+  color: #91a1b7;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.settings-appearance-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.settings-appearance-picker .skin-option {
+  min-height: 31px;
+  padding: 0 10px;
+  border: 1px solid rgba(165, 184, 211, 0.2);
+  border-radius: 10px;
+  color: #9cabc0;
+  background: rgba(10, 17, 30, 0.65);
+  font-size: 9px;
+  transition:
+    color 150ms ease,
+    border-color 150ms ease,
+    background 150ms ease;
+}
+
+.settings-appearance-picker .skin-option.is-active {
+  border-color: rgba(195, 169, 120, 0.46);
+  color: #f0dfbb;
+  background: rgba(195, 169, 120, 0.16);
+}
+
+@media (max-width: 380px) {
+  .settings-group-content .device-settings-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

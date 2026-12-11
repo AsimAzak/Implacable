@@ -1,0 +1,542 @@
+{
+  "schema_version": 1,
+  "ship_name": "Implacable",
+  "images": [
+    "images/Implacable.png",
+    "images/ImplacableCN.png",
+    "images/ImplacableBanner.png",
+    "images/ImplacableSchool.png",
+    "images/ImplacableSchoolCN.png",
+    "images/ImplacableSchoolWithoutBG.png",
+    "images/ImplacableSchoolCNWithoutBG.png",
+    "images/ImplacableSchoolBanner.png",
+    "images/ImplacableSpring.png",
+    "images/ImplacableSpringWithoutBG.png",
+    "images/ImplacableSpringBanner.png"
+  ],
+  "quotes": [
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Ship Description",
+      "text": "Implacable-class aircraft carrier – Implacable.",
+      "audio": null
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Self Introduction",
+      "text": "I was made as an improvement to the Illustrious class. Sadly, like many late arrivals to the war, my name is only an insignificant footnote in the chronicles of victory. Be that as it may... have you started thinking about how you're going to \"use\" me, Commander?",
+      "audio": "audio/Implacable_SelfIntroJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Acquisition",
+      "text": "A most blessed meeting, Commander. I am Implacable, Royal Navy armoured carrier. There's no need to be in such a hurry to tell me about yourself. Your past, your future; your mind, and your body – heehee, shall all be revealed to me in due time. So, let's get to know each other, slowly but surely, little by little.",
+      "audio": "audio/Implacable_IntroJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Login",
+      "text": "May blessings find their way to you, Commander. Through who? Yes, who indeed.",
+      "audio": "audio/Implacable_LogJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Details",
+      "text": "Tea parties with the Illustrious sisters are fun... until it's my turn to brew tea. Do you know how this suppressed yearning feels, Commander?",
+      "audio": "audio/Implacable_DetailsJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Idle) 1",
+      "text": "Why the long face? Concerned about your friends at sea, or simply stressed over work? Don't bottle up your feelings – let it all out.",
+      "audio": "audio/Implacable_SecIdle1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Idle) 2",
+      "text": "Tell me, among the four Illustrious sisters, whose tea is your favourite? ...Ah, you want to know mine? Hmm... I'd say it's the robust Assam.",
+      "audio": "audio/Implacable_SecIdle2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Idle) 3",
+      "text": "Showing neither mercy nor pity, never being appeased, stopping for nothing – that's what it means to be implacable. Perhaps you'd like to test me, Commander?",
+      "audio": "audio/Implacable_SecIdle3JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Idle) 4",
+      "text": "Trouble concentrating, Commander? Let's get you back on track with a rousing distraction. Go on, take a look~♥",
+      "audio": "audio/Implacable_SecIdle4JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Idle) 5",
+      "text": "Brain fog, you say? I may have just the cure – Royal Navy cuisine, enhanced with tongue-sizzling spice. Care for a taste?",
+      "audio": "audio/Implacable_SecIdle5JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Touch)",
+      "text": "People have many reasons for pursuing physical contact. What's yours, Commander?",
+      "audio": "audio/Implacable_Sec1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Special Touch)",
+      "text": "Say, Commander... Are you just playing around, or are you being a sinful little thing? Heehee~♥",
+      "audio": "audio/Implacable_Sec2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Secretary (Headpat)",
+      "text": "Excuse me? Do you want the same done to you? Heehee♥",
+      "audio": "audio/Implacable_HeadpatJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Task",
+      "text": "Are you tired of performing your neverending duty? Heehee. Here I thought you enjoyed it, considering how unswerving your commitment is.",
+      "audio": "audio/Implacable_TaskJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Task Complete",
+      "text": "A mission's been completed, has it? Heehee. May this bounty bring you joy one doesn't find every day.",
+      "audio": "audio/Implacable_TaskCJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Mail",
+      "text": "There's a letter for you. Remember, people have high hopes for you, and you're not one to disappoint.",
+      "audio": "audio/Implacable_MailJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Return From Mission",
+      "text": "Oh, welcome back... The stuff in your cup looks off? You mean the tea I brewed for you? Why?",
+      "audio": "audio/Implacable_MissionFinJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Commission",
+      "text": "The commission team has come back. You arriving on scene quickly to thank them is the best reward they could ask for.",
+      "audio": "audio/Implacable_CommissionJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Strengthening",
+      "text": "A blessing, straight from you? Heehee. Allow me to give you my own blessings~",
+      "audio": "audio/Implacable_StrJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Start Mission",
+      "text": "In Her Majesty's name, I shall vanquish the wrongdoers.",
+      "audio": "audio/Implacable_MissionStartJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "MVP",
+      "text": "We should celebrate this triumph. After all, Lady Luck only lifts the hem of her dress to those who'll look♪",
+      "audio": "audio/Implacable_MVPJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Defeat",
+      "text": "This defeat is like a stain on a white veil... Tiny, yet vexing.",
+      "audio": "audio/Implacable_DefeatJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Skill Activation",
+      "text": "Think you can stop me?",
+      "audio": "audio/Implacable_SkillActivationJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Low HP",
+      "text": "Heehee. I'll get you for this.",
+      "audio": "audio/Implacable_LowHPJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Affinity (Disappointed)",
+      "text": "Surrender to darkness if you wish, but where should those who see you as their light go?",
+      "audio": "audio/Implacable_Affinity0JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Affinity (Stranger)",
+      "text": "My name suggests I'm vindictive: unwilling to offer mercy or compassion. In truth, I simply believe in my loyalties and convictions. As someone with great responsibility, surely you agree it's best not to fixate on the little things.",
+      "audio": "audio/Implacable_Affinity1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Affinity (Friendly)",
+      "text": "What I desire is more than a mere symbol of victory – I crave someone who will answer my thoughts, sentiments, desires, and expectations. In other words... Indeed, if you do not know how to do so, why not try listening to my every word from now on? Heehee~♥",
+      "audio": "audio/Implacable_Affinity2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Affinity (Like)",
+      "text": "Strong sentiments – be they faith or lust – do not necessarily lead to sin. There's no fun in being a slave to your conscience. If I were to offer myself to you, no strings attached whatsoever, gladly accepting is the right thing to do.",
+      "audio": "audio/Implacable_Affinity3JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Affinity (Love)",
+      "text": "Love arises from the human's primordial desire for companionship. Once someone beckons you, it only makes sense to cast aside your doubts, and indulge in that sweet, succulent euphoria... Heehee. Yet, you seem to have difficulty accepting this. Deny yourself all you want. Seeing how long you can fight your urges is fun in its own way.",
+      "audio": "audio/Implacable_Affinity4JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Present",
+      "text": "What a magnanimous gesture this is... it makes me wonder if there isn't some ulterior motive? Heehee. An offering is made when one seeks to have a desire fulfilled. There's no shame in it~♪",
+      "audio": "audio/Implacable_GiftLikeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Pledge",
+      "text": "You still deny yourself? Heehee, I understand. The shackles of inhibition are hard to break. Just close your eyes, relax, and empty your mind as I've taught you. I'm going to give you a mark of pleasure that will never go away♥",
+      "audio": "audio/Implacable_PledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Additional Voice Line 1",
+      "text": "(Sortie with at least 1 of: Illustrious, Victorious, Formidable, Indomitable) How's your day, my prim and proper sisters?",
+      "audio": "audio/Implacable_Extra1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Gift Description Valentine's 2024",
+      "text": "Happy Valentine's, Commander. In light of the day it is, I've made you tea with melted chocolate inside... \"Doesn't look very appetising\"? Commander! You've not even tasted it yet. It hurts me to hear you say that.",
+      "audio": null
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin",
+      "event": "Gift Description Valentine's 2025",
+      "text": "Good day, Commander. I've brought chocolate and tea for you. Oh, what's that? Just seeing the colour makes you nervous? Heehee. Come on now, it's Valentine's Day, so can't we throw a little reason out the window? Who knows – it might be a surprisingly wonderful experience for you♥",
+      "audio": null
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Login",
+      "text": "While there are many who'll give their all for you, I'm the only one who can answer your prayers at the moment. Heehee♥",
+      "audio": "audio/Implacable_LogBasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Details",
+      "text": "If you're bored, we can go look if the canteen's offering anything new. Let's also pop down to the shop and see what's on sale. Heehee. If you want to kill time, might as well do it with me, right?",
+      "audio": "audio/Implacable_DetailsBasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Idle) 6",
+      "text": "You're grimacing again... Fine. Come here and lie down. I'll help you let out all those woes and pent-up stress.",
+      "audio": "audio/Implacable_SecIdle6BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Idle) 7",
+      "text": "Idols, hmm? I suppose Illustrious and the rest have what it takes. I'd also say that you're like the entire fleet's idol, Commander. Heehee♥",
+      "audio": "audio/Implacable_SecIdle7BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Idle) 8",
+      "text": "I don't mind if you're biased or pick favourites, just don't look away when we're all to ourselves. If you do... Well, I'll put a curse on you. Heehee♥",
+      "audio": "audio/Implacable_SecIdle8BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Idle) 9",
+      "text": "Virtuous people losing their way, heroes giving in to corruption... Those who've grown bored of conventional stories find a guilty pleasure in such things.",
+      "audio": "audio/Implacable_SecIdle9BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Idle) 10",
+      "text": "While Illustrious is a great teacher during exercises, Indomitable seems hellbent on always cutting corners... Maybe they bore her and all she wants is to go home and chat over tea. Heehee.",
+      "audio": "audio/Implacable_SecIdle10BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Touch)",
+      "text": "Will you say the words, or do you want me to do it? Heehee♪",
+      "audio": "audio/Implacable_Sec1BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Special Touch)",
+      "text": "You wouldn't hesitate on the battlefield, would you? Go on, show me how brave you are♥",
+      "audio": "audio/Implacable_Sec2BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Secretary (Headpat)",
+      "text": "My prayers are with you, Commander. Now... and forever.",
+      "audio": "audio/Implacable_HeadpatBasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Return From Mission",
+      "text": "Say... Isn't there even a chance you'll drink my tea? You could at least pretend to sip it to let me feel good about myself.",
+      "audio": "audio/Implacable_MissionFinBasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Start Mission",
+      "text": "On the Commander's name, I shall smite all who stand in our way.",
+      "audio": "audio/Implacable_MissionStartBasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "MVP",
+      "text": "I dedicate this victory to you, my beloved Commander.",
+      "audio": "audio/Implacable_MVPBasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Default Skin (EXTRA: Post-Oath)",
+      "event": "Affinity (Love)",
+      "text": "It's wrong to pray only for you and nobody else. However, you're the very person who pushed me in this direction. It is your mistake – do you know what you must do to rectify it? Yes, you do. You have to throw reason to the wayside and let your throbbing... heart take over. Heehee~♥",
+      "audio": "audio/Implacable_Affinity4BasePostPledgeJP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Ship Description",
+      "text": "Oh my... It seems I've shown you a rather unseemly side of me. Would you help me clean up here, Commander? You know... before any of the other girls find out. Heehee~♥",
+      "audio": null
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Acquisition",
+      "text": "Oh my... It seems I've shown you a rather unseemly side of me. Would you help me clean up here, Commander? You know... before any of the other girls find out. Heehee~♥",
+      "audio": "audio/Implacable_IntroSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Login",
+      "text": "You will surely have a blessed day. Why? Because I'm attracting all the bad luck♪",
+      "audio": "audio/Implacable_LogSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Details",
+      "text": "Would you rather be a teacher or a pupil, Commander? Imagine being the pupil everyone looks up to, but you have naughty thoughts about your teacher... What a stimulating scenario that would be~♥",
+      "audio": "audio/Implacable_DetailsSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Secretary (Idle) 1",
+      "text": "Gosh, I'm soaked... What a pain. Should I go get changed after all?",
+      "audio": "audio/Implacable_SecIdle1Skin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Secretary (Idle) 2",
+      "text": "As it turns out, the cafeteria's \"ultra spicy\" meal isn't very spicy at all. Maybe I'll make note of that on the next school survey.",
+      "audio": "audio/Implacable_SecIdle2Skin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Secretary (Idle) 3",
+      "text": "I assume you've already given some thought to how to deal with \"eccentric\" pupils? Heehee. I'm interested to see how you \"educate\" those who step out of line♥",
+      "audio": "audio/Implacable_SecIdle3Skin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Secretary (Touch)",
+      "text": "My button's come undone? Heehee, thanks. So, Commander... What are you really getting at here?",
+      "audio": "audio/Implacable_Sec1Skin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Secretary (Special Touch)",
+      "text": "You've been waiting for this chance to make your move, haven't you? Heehee♥",
+      "audio": "audio/Implacable_Sec2Skin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Secretary (Headpat)",
+      "text": "Oh my, are you trying to take advantage of me when I'm vulnerable~?",
+      "audio": "audio/Implacable_HeadpatSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Return From Mission",
+      "text": "Commander, have you seen the tea I made earlier? No? Maybe a Royal Maid mistook it for something dubious and poured it down the sink...",
+      "audio": "audio/Implacable_MissionFinSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Commission",
+      "text": "The supplies seem to have arrived. Hmm... Surely you don't plan on making poor little me fetch them?",
+      "audio": "audio/Implacable_CommissionSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Start Mission",
+      "text": "It's time to see the results of your studies. Don't let me down♪",
+      "audio": "audio/Implacable_MissionStartSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "MVP",
+      "text": "Nothing makes a teacher happier than seeing her pupils get good results♪",
+      "audio": "audio/Implacable_MVPSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Shepherd of the \"Lost\"",
+      "event": "Defeat",
+      "text": "Ugh... Sorry, I should've been more diligent.",
+      "audio": "audio/Implacable_DefeatSkin1JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Ship Description",
+      "text": "I see that passionate look in your eyes... Do you crave this fine wine, or is there something more intoxicating you'd like to indulge in?",
+      "audio": null
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Acquisition",
+      "text": "I see that passionate look in your eyes... Do you crave this fine wine, or is there something more intoxicating you'd like to indulge in?",
+      "audio": "audio/Implacable_IntroSkin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Login",
+      "text": "Such a fine drink... is my blessing for you. May I propose a toast to our union?",
+      "audio": "audio/Implacable_LogSkin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Secretary (Idle) 1",
+      "text": "Oh, my... I spilled it. I'm such a mess now♥ Commander, can you clean me up?",
+      "audio": "audio/Implacable_SecIdle1Skin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Secretary (Idle) 2",
+      "text": "This hairpin is all the rage in the Dragon Empery. Does this different side of me awaken anything in you? Heehee.",
+      "audio": "audio/Implacable_SecIdle2Skin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Secretary (Idle) 3",
+      "text": "Your eyes look a little hazy. Are you drunk already? I made tea to help us sober up... Hmm? Wait, you sobered up already?",
+      "audio": "audio/Implacable_SecIdle3Skin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Secretary (Touch)",
+      "text": "Mm... Do I smell like wine now?",
+      "audio": "audio/Implacable_Sec1Skin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Secretary (Special Touch)",
+      "text": "Mmnh... I'm starting to go numb... Oh, you'll relieve it for me? Well, I hope you'll take good care of me♥",
+      "audio": "audio/Implacable_Sec2Skin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Secretary (Headpat)",
+      "text": "Mm... Phew. Wine tastes better when you drink from here, doesn't it? Heehee.",
+      "audio": "audio/Implacable_HeadpatSkin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Return From Mission",
+      "text": "You look awfully tired... Why don't you come lean on me? I bet you I'm softer than any pillow.",
+      "audio": "audio/Implacable_MissionFinSkin2JP.ogg"
+    },
+    {
+      "server": "English Server",
+      "skin": "Her Beauty Runneth Over",
+      "event": "Affinity (Love)",
+      "text": "It's all empty... Well, the night has only just begun. Instead of sharing empty words, let me help you release that pent-up fatigue with my own hands, okay?",
+      "audio": "audio/Implacable_Affinity4Skin2JP.ogg"
+    }
+  ],
+  "last_updated": "2026-11-06T02:36:48Z",
+  "source": {
+    "quotes": "https://azurlane.koumakan.jp/wiki/Implacable/Quotes",
+    "gallery": "https://azurlane.koumakan.jp/wiki/Implacable/Gallery"
+  }
+}

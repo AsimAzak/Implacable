@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Shipfu</string>
+    <string name="title_activity_main">Shipfu</string>
+    <string name="package_name">com.shipfu.app</string>
+    <string name="custom_url_scheme">com.shipfu.app</string>
+    <string name="widget_name">Shipfu</string>
+    <string name="widget_description">Implacable daily schedule, upcoming events, and task overview.</string>
+    <string name="widget_banner_description">Implacable character banner</string>
+    <string name="widget_pending_count_zero">0 pending</string>
+    <plurals name="widget_pending_count">
+        <item quantity="one">%1$d task pending</item>
+        <item quantity="other">%1$d tasks pending</item>
+    </plurals>
+    <string name="widget_completed_count">✓ %1$d completed</string>
+    <string name="widget_schedule_more">+%1$d more · open full schedule</string>
+</resources>
